@@ -25,7 +25,7 @@ button.primary{background:var(--accent);border-color:var(--accent);color:#21170e
 .warning{color:#ffdcc7;background:#3a2d23;border-left:3px solid var(--accent);padding:12px 14px;margin-top:14px;border-radius:8px}
 .error{border-color:#af6064;background:#4d292d;color:#ffe5e5}
 .notes{font-size:.85rem;color:var(--muted);line-height:1.6}
-.pages{display:grid;gap:24px;margin-top:22px;max-width:100%;justify-items:center}
+.pages{overflow-x:auto;display:grid;gap:24px;margin-top:22px;max-width:100%;justify-items:center}
 .sheet{color:#151515;background:#fff;width:210mm;height:297mm;padding:10mm;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 8px 34px #0008;flex:none}
 .sheet.a3{width:297mm;height:420mm}
 .sheet-head{height:16mm;flex:none;border-bottom:.25mm solid #444;display:flex;justify-content:space-between;align-items:center;gap:6mm}
@@ -41,13 +41,13 @@ button.primary{background:var(--accent);border-color:var(--accent);color:#21170e
 .scale-bar .scale-label{background:white;padding:0 .7mm;position:absolute;left:50%;top:0;transform:translate(-50%,-75%);font:7pt Arial,sans-serif;white-space:nowrap}
 .sheet-foot .scale-note{font-size:7pt;white-space:nowrap}
 .page-info{text-align:right;max-width:110mm}
-@media(max-width:690px){.controls{grid-template-columns:1fr}.sheet-preview{overflow-x:auto}.panel{padding:15px}.wrap{width:calc(100% - 24px)}}
+@media(max-width:690px){.controls{grid-template-columns:1fr}.panel{padding:15px}.wrap{width:calc(100% - 24px)}}
 @media print{
 :root{color-scheme:light}
 html,body{margin:0!important;padding:0!important;background:#fff!important;color:#111!important}
 .no-print,.warning,.pages-title{display:none!important}
 .wrap{margin:0;padding:0;width:100%;max-width:none}
-.pages{display:block;margin:0;padding:0;max-width:none}
+.pages{overflow:visible;display:block;margin:0;padding:0;max-width:none}
 .sheet,.sheet.a3{margin:0;box-shadow:none;break-after:page;page-break-after:always;break-inside:avoid;page-break-inside:avoid}
 .sheet:last-child{break-after:auto;page-break-after:auto}
 }
@@ -74,7 +74,7 @@ html,body{margin:0!important;padding:0!important;background:#fff!important;color
     </div>
     <h2 class="pages-title" style="margin-top:25px">Print preview <span id="page-count" class="muted"></span></h2>
   </div>
-  <div class="pages" id="pages"></div>
+  <div class="pages" id="pages" role="region" aria-label="Scrollable print preview" tabindex="0"></div>
 </div>
 <script>
 'use strict';

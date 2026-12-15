@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none">
+<style>g{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.fine{stroke-width:1.3}.dash{stroke-dasharray:3 3}</style>
+<symbol id="menu" viewBox="0 0 24 24"><g><path d="M3 5h18M3 12h18M3 19h18"/></g></symbol>
+<symbol id="instagram" viewBox="0 0 24 24"><g><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.5" r=".6"/></g></symbol>
+<symbol id="down" viewBox="0 0 24 24"><g><path d="M5 9l7 7 7-7"/></g></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><g><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></g></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><g><path d="M5 19 19 5M6 5h13v13"/></g></symbol>
+<symbol id="search" viewBox="0 0 24 24"><g><circle cx="10" cy="10" r="7.5"/><path d="m16 16 5.5 5.5"/></g></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><g><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></g></symbol>
+<symbol id="step-dstv-converter" viewBox="0 0 64 50"><g>
+<path d="M7 15 27 4l20 11-20 11zM7 15v22l20 10 8-4M27 26v21M47 15v9M17 10l20 11v7"/>
+<path class="dash fine" d="M27 5v21M8 37l19-11"/>
+<path d="M38 35h21m-8-8 8 8-8 8"/></g></symbol>
+<symbol id="steel-nesting" viewBox="0 0 64 50"><g>
+<path d="M5 7h54v9H5zM5 21h54v9H5zM5 35h54v9H5zM36 7v9M47 7v9M21 21v9M43 21v9M17 35v9M35 35v9M52 35v9"/>
+<path class="fine" d="m48 15 7-7m-2 7 5-5M44 29l7-7m-2 7 7-7m-2 7 4-4M53 43l5-5"/></g></symbol>
+<symbol id="steel-weight" viewBox="0 0 64 50"><g>
+<path d="m6 19 30-15 22 6v4l-9 4v12l9 2v4L28 48 6 41v-4l9-4V25l-9-2z"/>
+<path d="m6 19 22 6 30-15M28 25v4l-8-2v14l8 3v4M6 37l9 3v-7M20 41l29-13M28 44l30-12M28 29l21-11"/>
+</g></symbol>
+<symbol id="bolt-torque" viewBox="0 0 64 50"><g transform="rotate(38 32 25)">
+<path d="M18 5 24 2h16l6 3v10l-6 3H24l-6-3zM24 8h16v10M24 8v10M18 5l6 3m16 0 6-3M24 18v25l3 3h10l3-3V18"/>
+<path d="m24 23 16-3m-16 8 16-3m-16 8 16-3m-16 8 16-3m-16 8 16-3"/></g></symbol>
+<symbol id="pipe-bend" viewBox="0 0 64 50"><g>
+<path d="M7 42V31A26 26 0 0 1 33 5h20m0 16H33a10 10 0 0 0-10 10v11"/>
+<ellipse cx="53" cy="13" rx="4" ry="8"/><ellipse cx="15" cy="42" rx="8" ry="3"/>
+<path class="dash fine" d="M15 35v-4a18 18 0 0 1 18-18h10M33 24v16h20"/><path d="M33 30a10 10 0 0 1 10 10"/></g></symbol>
+<symbol id="pipe-branch" viewBox="0 0 64 50"><g>
+<path d="M13 27 25 22V9m0 0c0-6 16-6 16 0s-16 6-16 0v17q6 7 16-4V9M41 15l7-3c10-4 16 13 9 17L20 45"/>
+<ellipse cx="16" cy="36" rx="7.5" ry="10.3" transform="rotate(-26 16 36)"/><path class="dash fine" d="M25 22l16-7M32 13v15"/></g></symbol>
+<symbol id="roll-cage" viewBox="0 0 64 50"><g>
+<path d="m5 35 1-11 14-13q2-2 5-1l17 5q3 1 4 4l3 22M5 35l24 8 29-12-9-21q-1-3-4-4L32 3q-3-1-5 2l-7 6-1 18M6 24l23 7 14-15M29 31v12M45 15l4-5M19 29l30 12M20 11l29 30M43 16 19 29M6 24l13 5M29 31l20 10M5 35l14-6"/></g></symbol>
+<symbol id="triangle-calculator" viewBox="0 0 64 50"><g>
+<path d="M6 43h52L6 5zM6 35h8v8M45 33a15 15 0 0 0-3 10"/>
+<path class="fine" d="M21 6l35 25M20 10l1-4 5-1M51 32l5-1 1-5M21 43v-4M28 43v-6M35 43v-4M6 27h4M6 20h6"/>
+</g></symbol>
+</svg>
